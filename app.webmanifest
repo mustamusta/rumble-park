@@ -1,0 +1,10 @@
+{
+  "name": "Rumble Park",
+  "short_name": "Rumble Park",
+  "start_url": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#241a3c",
+  "theme_color": "#241a3c",
+  "icons": [{ "src": "icon.png", "sizes": "512x512", "type": "image/png" }]
+}
